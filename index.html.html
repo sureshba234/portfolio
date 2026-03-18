@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suresh — Python Full Stack Developer | Hyderabad</title>
+<meta name="description" content="Suresh is a B.Tech CS (AI & ML) graduate from Hyderabad — Python Full Stack Developer, Backend Engineer, and ML Enthusiast. Available for full-time roles and internships.">
+<meta name="keywords" content="Suresh, Python Developer, Full Stack Developer, Django, React, Hyderabad, Fresher, ML Engineer, DevOps">
+<meta property="og:title" content="Suresh — Python Full Stack Developer">
+<meta property="og:description" content="B.Tech CS (AI & ML) 2025 Graduate. Building real-world solutions with Python, Django, React, Docker.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #060b18;
+  --bg2: #0a1020;
+  --cyan: #00d4ff;
+  --violet: #7c3aed;
+  --cyan-dim: rgba(0,212,255,0.15);
+  --violet-dim: rgba(124,58,237,0.15);
+  --white: #ffffff;
+  --gray: #94a3b8;
+  --gray2: #64748b;
+  --card: rgba(255,255,255,0.04);
+  --card-border: rgba(255,255,255,0.08);
+  --glow-cyan: 0 0 30px rgba(0,212,255,0.3);
+  --glow-violet: 0 0 30px rgba(124,58,237,0.3);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{background:var(--bg);color:var(--white);font-family:'DM Sans',sans-serif;overflow-x:hidden;cursor:none}
+
+/* CUSTOM CURSOR */
+#cursor{position:fixed;width:12px;height:12px;border-radius:50%;background:var(--cyan);pointer-events:none;z-index:9999;transition:transform 0.1s ease,opacity 0.2s;mix-blend-mode:screen;transform:translate(-50%,-50%)}
+#cursor-ring{position:fixed;width:36px;height:36px;border-radius:50%;border:1.5px solid rgba(0,212,255,0.4);pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:transform 0.15s ease,width 0.2s,height 0.2s}
+
+/* ANIMATED BACKGROUND */
+.bg-mesh{position:fixed;inset:0;z-index:0;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(80px);opacity:0.18;animation:blobmove 18s ease-in-out infinite alternate}
+.blob-1{width:600px;height:600px;background:radial-gradient(circle,#7c3aed,transparent);top:-100px;left:-150px;animation-duration:20s}
+.blob-2{width:500px;height:500px;background:radial-gradient(circle,#00d4ff,transparent);bottom:-80px;right:-100px;animation-duration:15s;animation-delay:-5s}
+.blob-3{width:400px;height:400px;background:radial-gradient(circle,#0ea5e9,transparent);top:40%;left:50%;animation-duration:25s;animation-delay:-10s}
+@keyframes blobmove{0%{transform:translate(0,0) scale(1)}33%{transform:translate(60px,-40px) scale(1.1)}66%{transform:translate(-40px,60px) scale(0.95)}100%{transform:translate(30px,20px) scale(1.05)}}
+
+/* GRID OVERLAY */
+.bg-grid{position:fixed;inset:0;z-index:0;background-image:linear-gradient(rgba(0,212,255,0.025) 1px,transparent 1px),linear-gradient(90deg,rgba(0,212,255,0.025) 1px,transparent 1px);background-size:60px 60px;pointer-events:none}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:0 5%;height:70px;display:flex;align-items:center;justify-content:space-between;backdrop-filter:blur(20px);background:rgba(6,11,24,0.8);border-bottom:1px solid rgba(255,255,255,0.06);transition:all 0.3s}
+.nav-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.3rem;letter-spacing:-0.02em;color:var(--white);text-decoration:none}
+.nav-logo span{color:var(--cyan)}
+.nav-links{display:flex;align-items:center;gap:2rem;list-style:none}
+.nav-links a{color:var(--gray);text-decoration:none;font-size:0.88rem;font-weight:500;letter-spacing:0.02em;transition:color 0.2s;position:relative}
+.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1.5px;background:var(--cyan);transition:width 0.3s}
+.nav-links a:hover,.nav-links a.active{color:var(--white)}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-hire{background:linear-gradient(135deg,var(--cyan),var(--violet));color:var(--white)!important;padding:0.5rem 1.2rem;border-radius:8px;font-weight:600;font-size:0.85rem;transition:box-shadow 0.3s,transform 0.2s!important}
+.nav-hire:hover{box-shadow:var(--glow-cyan);transform:translateY(-1px)!important}
+.nav-hire::after{display:none!important}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:5px}
+.hamburger span{display:block;width:22px;height:2px;background:var(--white);transition:all 0.3s;border-radius:2px}
+
+/* HERO */
+#home{min-height:100vh;display:flex;align-items:center;padding:100px 5% 60px;position:relative;z-index:1}
+.hero-inner{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;max-width:1200px;width:100%;margin:0 auto}
+.hero-label{font-size:0.8rem;font-weight:500;letter-spacing:0.15em;color:var(--cyan);text-transform:uppercase;margin-bottom:1rem;display:flex;align-items:center;gap:0.5rem}
+.hero-label::before{content:'';width:30px;height:1.5px;background:var(--cyan)}
+.hero-title{font-family:'Syne',sans-serif;font-size:clamp(2.4rem,5vw,3.8rem);font-weight:800;line-height:1.1;letter-spacing:-0.03em;margin-bottom:0.5rem}
+.hero-title .wave{display:inline-block;animation:wave 2.5s ease-in-out infinite}
+@keyframes wave{0%,100%{transform:rotate(0deg)}20%{transform:rotate(20deg)}40%{transform:rotate(-10deg)}60%{transform:rotate(16deg)}80%{transform:rotate(-6deg)}}
+.hero-typewriter{font-family:'Syne',sans-serif;font-size:clamp(1.4rem,3vw,2.2rem);font-weight:700;color:var(--cyan);min-height:2.6rem;margin-bottom:1.2rem}
+.cursor-blink{animation:blink 1s step-end infinite;color:var(--violet)}
+@keyframes blink{50%{opacity:0}}
+.hero-bio{color:var(--gray);font-size:1rem;line-height:1.7;max-width:480px;margin-bottom:2rem}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:2rem}
+.btn-primary{background:linear-gradient(135deg,var(--cyan),#0080a0);color:#000;padding:0.75rem 1.6rem;border-radius:10px;font-weight:700;font-size:0.9rem;text-decoration:none;transition:all 0.3s;display:inline-flex;align-items:center;gap:0.4rem}
+.btn-primary:hover{box-shadow:var(--glow-cyan);transform:translateY(-2px)}
+.btn-outline{border:1.5px solid rgba(255,255,255,0.2);color:var(--white);padding:0.75rem 1.6rem;border-radius:10px;font-weight:600;font-size:0.9rem;text-decoration:none;transition:all 0.3s;display:inline-flex;align-items:center;gap:0.4rem;backdrop-filter:blur(10px)}
+.btn-outline:hover{border-color:var(--cyan);color:var(--cyan);box-shadow:var(--glow-cyan)}
+.hero-socials{display:flex;gap:1rem}
+.social-icon{width:40px;height:40px;border-radius:10px;background:var(--card);border:1px solid var(--card-border);display:flex;align-items:center;justify-content:center;text-decoration:none;color:var(--gray);transition:all 0.3s;font-size:1.1rem}
+.social-icon:hover{border-color:var(--cyan);color:var(--cyan);box-shadow:var(--glow-cyan);transform:translateY(-2px)}
+.hero-code{position:relative}
+.code-window{background:rgba(6,11,24,0.9);border:1px solid rgba(0,212,255,0.2);border-radius:16px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,0.5),var(--glow-cyan)}
+.code-header{display:flex;align-items:center;gap:0.5rem;padding:0.9rem 1rem;background:rgba(255,255,255,0.04);border-bottom:1px solid rgba(255,255,255,0.06)}
+.dot{width:12px;height:12px;border-radius:50%}
+.dot-r{background:#ff5f57}.dot-y{background:#febc2e}.dot-g{background:#28c840}
+.code-file{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:var(--gray2)}
+.code-body{padding:1.5rem;font-family:'JetBrains Mono',monospace;font-size:0.78rem;line-height:1.8;white-space:pre;overflow:hidden}
+.c-comment{color:#4a5568}.c-keyword{color:#c678dd}.c-func{color:#61afef}.c-str{color:#98c379}.c-num{color:#d19a66}.c-class{color:#e5c07b}.c-self{color:#e06c75}.c-dec{color:#56b6c2}
+.floating-pills{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.pill{position:absolute;padding:0.3rem 0.7rem;border-radius:20px;font-size:0.72rem;font-weight:600;border:1px solid;animation:float-pill 8s ease-in-out infinite;backdrop-filter:blur(10px)}
+.pill-cyan{background:rgba(0,212,255,0.1);border-color:rgba(0,212,255,0.3);color:var(--cyan)}
+.pill-violet{background:rgba(124,58,237,0.1);border-color:rgba(124,58,237,0.3);color:#a78bfa}
+@keyframes float-pill{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-15px) rotate(3deg)}}
+
+/* PARTICLES */
+.particles{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.particle{position:absolute;width:3px;height:3px;border-radius:50%;background:var(--cyan);opacity:0;animation:particle-rise linear infinite}
+@keyframes particle-rise{0%{transform:translateY(0) scale(1);opacity:0.6}100%{transform:translateY(-100vh) scale(0);opacity:0}}
+
+/* SECTIONS */
+section{position:relative;z-index:1;padding:100px 5%}
+.section-inner{max-width:1200px;margin:0 auto}
+.section-label{font-size:0.78rem;font-weight:600;letter-spacing:0.2em;color:var(--cyan);text-transform:uppercase;margin-bottom:0.8rem;display:flex;align-items:center;gap:0.6rem}
+.section-label::before{content:'';width:24px;height:1.5px;background:var(--cyan)}
+.section-title{font-family:'Syne',sans-serif;font-size:clamp(2rem,4vw,2.8rem);font-weight:800;letter-spacing:-0.03em;margin-bottom:1rem}
+.section-title span{color:var(--cyan)}
+.section-sub{color:var(--gray);font-size:1rem;line-height:1.7;max-width:600px;margin-bottom:3.5rem}
+
+/* REVEAL ANIMATION */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 0.7s ease,transform 0.7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-delay-1{transition-delay:0.1s}
+.reveal-delay-2{transition-delay:0.2s}
+.reveal-delay-3{transition-delay:0.3s}
+.reveal-delay-4{transition-delay:0.4s}
+.reveal-delay-5{transition-delay:0.5s}
+
+/* GLASS CARD */
+.glass{background:var(--card);backdrop-filter:blur(20px);border:1px solid var(--card-border);border-radius:16px}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:300px 1fr;gap:4rem;align-items:start}
+.about-photo{position:relative;text-align:center}
+.photo-ring{width:200px;height:200px;border-radius:50%;margin:0 auto 1.5rem;position:relative}
+.photo-ring::before{content:'';position:absolute;inset:-4px;border-radius:50%;background:linear-gradient(135deg,var(--cyan),var(--violet));animation:spin-ring 4s linear infinite;z-index:0}
+@keyframes spin-ring{to{transform:rotate(360deg)}}
+.photo-inner{width:200px;height:200px;border-radius:50%;background:linear-gradient(135deg,rgba(0,212,255,0.2),rgba(124,58,237,0.2));display:flex;align-items:center;justify-content:center;position:relative;z-index:1;font-size:5rem;border:4px solid var(--bg)}
+.about-tagline{font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:600;color:var(--gray);text-align:center;line-height:1.5}
+.about-tags{display:flex;flex-wrap:wrap;gap:0.5rem;justify-content:center;margin-top:1rem}
+.about-tag{font-size:0.72rem;padding:0.25rem 0.7rem;border-radius:20px;background:var(--cyan-dim);border:1px solid rgba(0,212,255,0.25);color:var(--cyan);font-weight:500}
+.about-text p{color:var(--gray);line-height:1.8;font-size:0.95rem;margin-bottom:1rem}
+.about-text p strong{color:var(--white)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:2rem 0}
+.stat-card{text-align:center;padding:1.2rem 0.8rem}
+.stat-num{font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;color:var(--cyan);display:block}
+.stat-label{font-size:0.75rem;color:var(--gray);margin-top:0.2rem;line-height:1.4}
+.looking-for{margin-top:1.5rem;padding:1.2rem 1.5rem;border-radius:12px;background:linear-gradient(135deg,rgba(0,212,255,0.06),rgba(124,58,237,0.06));border:1px solid rgba(0,212,255,0.15)}
+.looking-for h4{font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:700;margin-bottom:0.8rem;color:var(--white)}
+.looking-for li{color:var(--gray);font-size:0.88rem;line-height:1.7;list-style:none;padding-left:1.2rem;position:relative}
+.looking-for li::before{content:'→';position:absolute;left:0;color:var(--cyan);font-size:0.75rem}
+
+/* SKILLS */
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:1.5rem}
+.skill-category{padding:1.8rem}
+.skill-cat-title{font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:700;margin-bottom:1.2rem;display:flex;align-items:center;gap:0.6rem}
+.skill-badges{display:flex;flex-wrap:wrap;gap:0.5rem}
+.badge{padding:0.35rem 0.85rem;border-radius:20px;font-size:0.78rem;font-weight:500;border:1px solid;transition:all 0.25s;cursor:default;position:relative}
+.badge-pro{background:rgba(0,212,255,0.1);border-color:rgba(0,212,255,0.3);color:var(--cyan)}
+.badge-pro:hover{background:rgba(0,212,255,0.2);box-shadow:0 0 15px rgba(0,212,255,0.3);transform:translateY(-2px)}
+.badge-fam{background:rgba(124,58,237,0.1);border-color:rgba(124,58,237,0.3);color:#a78bfa}
+.badge-fam:hover{background:rgba(124,58,237,0.2);box-shadow:0 0 15px rgba(124,58,237,0.3);transform:translateY(-2px)}
+.badge-learn{background:rgba(148,163,184,0.1);border-color:rgba(148,163,184,0.2);color:var(--gray)}
+.badge-learn:hover{background:rgba(148,163,184,0.15);box-shadow:0 0 15px rgba(148,163,184,0.2);transform:translateY(-2px)}
+.skill-legend{display:flex;gap:1.5rem;margin-top:2.5rem;flex-wrap:wrap}
+.legend-item{display:flex;align-items:center;gap:0.5rem;font-size:0.78rem;color:var(--gray)}
+.legend-dot{width:10px;height:10px;border-radius:50%}
+.legend-dot-pro{background:var(--cyan)}.legend-dot-fam{background:#7c3aed}.legend-dot-learn{background:var(--gray2)}
+
+/* PROJECTS */
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:2rem}
+.project-card{padding:0;overflow:hidden;transition:transform 0.3s,box-shadow 0.3s;cursor:pointer}
+.project-card:hover{transform:translateY(-8px) rotateX(2deg);box-shadow:0 30px 60px rgba(0,0,0,0.4),0 0 40px rgba(0,212,255,0.15)}
+.project-preview{height:180px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.proj-1-bg{background:linear-gradient(135deg,#0a1628 0%,#0e2041 40%,#0a3060 100%)}
+.proj-2-bg{background:linear-gradient(135deg,#0d1425 0%,#1a1040 50%,#0f0825 100%)}
+.proj-3-bg{background:linear-gradient(135deg,#0f1a1f 0%,#0a2525 50%,#071515 100%)}
+.proj-icon{font-size:3.5rem;opacity:0.9;filter:drop-shadow(0 0 20px rgba(0,212,255,0.5))}
+.proj-lines{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.proj-line{position:absolute;height:1px;background:linear-gradient(90deg,transparent,rgba(0,212,255,0.3),transparent);animation:scan 3s ease-in-out infinite}
+.project-body{padding:1.5rem}
+.project-title{font-family:'Syne',sans-serif;font-size:1.15rem;font-weight:700;margin-bottom:0.8rem}
+.project-stack{display:flex;flex-wrap:wrap;gap:0.4rem;margin-bottom:1rem}
+.stack-tag{font-size:0.68rem;font-weight:600;padding:0.2rem 0.6rem;border-radius:5px;background:rgba(0,212,255,0.08);border:1px solid rgba(0,212,255,0.2);color:var(--cyan);font-family:'JetBrains Mono',monospace}
+.project-desc{list-style:none;margin-bottom:1.2rem}
+.project-desc li{color:var(--gray);font-size:0.85rem;line-height:1.7;padding-left:1rem;position:relative;margin-bottom:0.3rem}
+.project-desc li::before{content:'▸';position:absolute;left:0;color:var(--cyan);font-size:0.7rem;top:0.1rem}
+.project-links{display:flex;gap:0.8rem}
+.proj-link{font-size:0.8rem;font-weight:600;text-decoration:none;padding:0.4rem 1rem;border-radius:7px;transition:all 0.25s;display:flex;align-items:center;gap:0.3rem}
+.proj-link-live{background:linear-gradient(135deg,var(--cyan),#0080a0);color:#000}
+.proj-link-live:hover{box-shadow:var(--glow-cyan)}
+.proj-link-gh{border:1px solid rgba(255,255,255,0.15);color:var(--gray)}
+.proj-link-gh:hover{border-color:var(--gray);color:var(--white)}
+.projects-more{text-align:center;margin-top:2.5rem}
+@keyframes scan{0%,100%{top:30%;opacity:0}50%{opacity:1}0%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+
+/* EDUCATION */
+.timeline{position:relative;padding-left:2.5rem}
+.timeline::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--cyan),var(--violet),transparent)}
+.timeline-item{position:relative;margin-bottom:3rem}
+.timeline-dot{position:absolute;left:-2.65rem;width:16px;height:16px;border-radius:50%;background:var(--cyan);box-shadow:0 0 15px rgba(0,212,255,0.6);top:0.3rem}
+.timeline-dot-2{background:var(--violet);box-shadow:0 0 15px rgba(124,58,237,0.6)}
+.timeline-dot-3{background:var(--gray2);box-shadow:none}
+.timeline-date{font-size:0.78rem;font-weight:600;color:var(--cyan);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.4rem;font-family:'JetBrains Mono',monospace}
+.timeline-title{font-family:'Syne',sans-serif;font-size:1.1rem;font-weight:700;margin-bottom:0.3rem}
+.timeline-school{color:var(--gray);font-size:0.88rem;margin-bottom:0.8rem}
+.timeline-content{color:var(--gray);font-size:0.85rem;line-height:1.7}
+.timeline-content strong{color:var(--white)}
+.course-tags{display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.7rem}
+.course-tag{font-size:0.7rem;padding:0.2rem 0.6rem;border-radius:5px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);color:var(--gray)}
+
+/* EXPERIENCE */
+.exp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+.exp-card{padding:1.5rem}
+.exp-icon{font-size:2rem;margin-bottom:0.8rem}
+.exp-title{font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:700;margin-bottom:0.5rem}
+.exp-desc{color:var(--gray);font-size:0.85rem;line-height:1.6}
+.available-banner{margin-top:2.5rem;padding:1.2rem 1.8rem;border-radius:12px;background:linear-gradient(135deg,rgba(0,212,255,0.08),rgba(124,58,237,0.08));border:1px solid rgba(0,212,255,0.2);display:flex;align-items:center;gap:1rem}
+.avail-dot{width:10px;height:10px;border-radius:50%;background:#22c55e;box-shadow:0 0 10px #22c55e;flex-shrink:0;animation:pulse-dot 2s ease-in-out infinite}
+@keyframes pulse-dot{0%,100%{box-shadow:0 0 10px #22c55e}50%{box-shadow:0 0 20px #22c55e,0 0 30px rgba(34,197,94,0.5)}}
+.avail-text{font-size:0.9rem;color:var(--white);font-weight:500}
+.avail-text span{color:var(--cyan)}
+
+/* CERTS */
+.certs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+.cert-card{padding:1.5rem;display:flex;flex-direction:column;gap:0.8rem;transition:all 0.3s}
+.cert-card:hover{border-color:rgba(0,212,255,0.3);box-shadow:var(--glow-cyan);transform:translateY(-4px)}
+.cert-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;background:linear-gradient(135deg,var(--cyan-dim),var(--violet-dim));border:1px solid rgba(0,212,255,0.2)}
+.cert-name{font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:700}
+.cert-provider{font-size:0.78rem;color:var(--gray)}
+.cert-verify{font-size:0.75rem;color:var(--cyan);text-decoration:none;display:flex;align-items:center;gap:0.3rem;font-weight:600;margin-top:auto;transition:gap 0.2s}
+.cert-verify:hover{gap:0.5rem}
+
+/* TECH GRID */
+.tech-bento{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:1rem}
+.tech-item{padding:1.2rem 0.8rem;text-align:center;border-radius:14px;transition:all 0.3s;cursor:default}
+.tech-item:hover{border-color:rgba(0,212,255,0.35);box-shadow:var(--glow-cyan);transform:translateY(-4px)}
+.tech-logo{font-size:2rem;margin-bottom:0.5rem;display:block}
+.tech-name{font-size:0.72rem;font-weight:600;color:var(--gray);transition:color 0.2s}
+.tech-item:hover .tech-name{color:var(--white)}
+
+/* BLOG */
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+.blog-card{padding:1.8rem;transition:all 0.3s}
+.blog-card:hover{border-color:rgba(0,212,255,0.3);transform:translateY(-4px)}
+.blog-tag{font-size:0.7rem;font-weight:600;color:var(--cyan);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.8rem;font-family:'JetBrains Mono',monospace}
+.blog-title{font-family:'Syne',sans-serif;font-size:1rem;font-weight:700;margin-bottom:0.6rem;line-height:1.4}
+.blog-excerpt{font-size:0.85rem;color:var(--gray);line-height:1.6;margin-bottom:1.2rem}
+.blog-link{font-size:0.8rem;color:var(--cyan);text-decoration:none;font-weight:600;display:flex;align-items:center;gap:0.3rem;transition:gap 0.2s}
+.blog-link:hover{gap:0.5rem}
+.blog-coming{display:inline-block;margin-top:2rem;font-size:0.83rem;color:var(--gray);font-style:italic}
+
+/* ACHIEVEMENTS */
+.ach-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem}
+.ach-item{padding:1.2rem 1.5rem;display:flex;align-items:center;gap:1rem;border-radius:12px;background:var(--card);border:1px solid var(--card-border);transition:all 0.3s}
+.ach-item:hover{border-color:rgba(0,212,255,0.25);transform:translateX(4px)}
+.ach-icon{font-size:1.5rem;flex-shrink:0}
+.ach-text{font-size:0.88rem;color:var(--gray);line-height:1.5}
+.ach-text strong{color:var(--white);display:block;font-size:0.9rem;margin-bottom:0.15rem}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1fr 380px;gap:3rem;align-items:start}
+.contact-form{display:flex;flex-direction:column;gap:1.2rem}
+.form-group{display:flex;flex-direction:column;gap:0.5rem}
+.form-label{font-size:0.82rem;font-weight:600;color:var(--gray);letter-spacing:0.05em}
+.form-input,.form-select,.form-textarea{width:100%;padding:0.8rem 1rem;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:10px;color:var(--white);font-family:'DM Sans',sans-serif;font-size:0.9rem;transition:border-color 0.25s,box-shadow 0.25s;outline:none;-webkit-appearance:none}
+.form-input:focus,.form-select:focus,.form-textarea:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(0,212,255,0.1)}
+.form-input::placeholder,.form-textarea::placeholder{color:var(--gray2)}
+.form-select option{background:#0a1020;color:var(--white)}
+.form-textarea{resize:vertical;min-height:140px}
+.form-submit{background:linear-gradient(135deg,var(--cyan),var(--violet));color:var(--white);padding:0.85rem 2rem;border-radius:10px;border:none;font-family:'Syne',sans-serif;font-size:1rem;font-weight:700;cursor:pointer;transition:all 0.3s;display:flex;align-items:center;justify-content:center;gap:0.5rem}
+.form-submit:hover{box-shadow:0 0 30px rgba(0,212,255,0.3),0 0 60px rgba(124,58,237,0.2);transform:translateY(-2px)}
+.contact-info{display:flex;flex-direction:column;gap:1.2rem}
+.status-badge{display:inline-flex;align-items:center;gap:0.5rem;padding:0.5rem 1rem;border-radius:20px;background:rgba(34,197,94,0.1);border:1px solid rgba(34,197,94,0.3);font-size:0.82rem;font-weight:600;color:#4ade80;margin-bottom:0.5rem}
+.contact-detail{padding:1rem 1.2rem;display:flex;align-items:center;gap:1rem;border-radius:12px;background:var(--card);border:1px solid var(--card-border);text-decoration:none;transition:all 0.3s}
+.contact-detail:hover{border-color:rgba(0,212,255,0.3);transform:translateX(4px)}
+.contact-detail-icon{font-size:1.3rem;flex-shrink:0}
+.contact-detail-info .label{font-size:0.72rem;color:var(--gray2);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:0.1rem;font-weight:600}
+.contact-detail-info .value{font-size:0.88rem;color:var(--white);font-weight:500}
+.contact-socials{display:flex;gap:0.8rem;margin-top:0.5rem}
+
+/* FOOTER */
+footer{position:relative;z-index:1;padding:3rem 5% 2rem;border-top:1px solid rgba(255,255,255,0.06)}
+.footer-inner{max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:1.5rem}
+.footer-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+.footer-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.2rem;color:var(--white)}
+.footer-logo span{color:var(--cyan)}
+.footer-links{display:flex;gap:1.5rem;flex-wrap:wrap}
+.footer-links a{color:var(--gray2);text-decoration:none;font-size:0.83rem;transition:color 0.2s}
+.footer-links a:hover{color:var(--cyan)}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.05)}
+.footer-copy{color:var(--gray2);font-size:0.8rem}
+.back-top{width:40px;height:40px;border-radius:10px;background:var(--card);border:1px solid var(--card-border);display:flex;align-items:center;justify-content:center;text-decoration:none;color:var(--gray);font-size:1rem;transition:all 0.3s}
+.back-top:hover{border-color:var(--cyan);color:var(--cyan);box-shadow:var(--glow-cyan)}
+
+/* MOBILE */
+.mobile-menu{display:none;position:fixed;inset:0;background:rgba(6,11,24,0.98);backdrop-filter:blur(20px);z-index:999;flex-direction:column;align-items:center;justify-content:center;gap:2.5rem}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-family:'Syne',sans-serif;font-size:1.5rem;font-weight:700;color:var(--white);text-decoration:none;transition:color 0.2s}
+.mobile-menu a:hover{color:var(--cyan)}
+.mobile-close{position:absolute;top:1.5rem;right:1.5rem;background:none;border:none;color:var(--white);font-size:1.5rem;cursor:pointer;padding:0.5rem}
+
+@media(max-width:900px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-code{display:none}
+  .about-grid{grid-template-columns:1fr;gap:2rem}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:1fr}
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .footer-top{flex-direction:column;text-align:center}
+}
+@media(max-width:600px){
+  section{padding:70px 4%}
+  .hero-btns{flex-direction:column;width:fit-content}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .tech-bento{grid-template-columns:repeat(auto-fill,minmax(80px,1fr))}
+}
+</style>
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<div class="bg-mesh">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+</div>
+<div class="bg-grid"></div>
+
+<!-- NAV -->
+<nav id="navbar" aria-label="Main navigation">
+  <a href="#home" class="nav-logo">Suresh<span>.dev</span></a>
+  <ul class="nav-links" role="list">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#blog">Blog</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#contact" class="nav-hire">Hire Me ✦</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation">
+  <button class="mobile-close" id="mobileClose" aria-label="Close menu">✕</button>
+  <a href="#home" onclick="closeMobile()">Home</a>
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#skills" onclick="closeMobile()">Skills</a>
+  <a href="#projects" onclick="closeMobile()">Projects</a>
+  <a href="#education" onclick="closeMobile()">Education</a>
+  <a href="#blog" onclick="closeMobile()">Blog</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+  <a href="#contact" onclick="closeMobile()" style="color:var(--cyan)">Hire Me ✦</a>
+</div>
+
+<!-- HERO -->
+<section id="home" style="padding-top:0">
+  <div class="particles" id="particles" aria-hidden="true"></div>
+  <div class="floating-pills" aria-hidden="true">
+    <span class="pill pill-cyan" style="top:20%;left:5%;animation-delay:0s">Python</span>
+    <span class="pill pill-violet" style="top:60%;left:3%;animation-delay:1.5s">Django</span>
+    <span class="pill pill-cyan" style="top:75%;left:12%;animation-delay:3s">React</span>
+    <span class="pill pill-violet" style="top:15%;right:12%;animation-delay:0.8s">Docker</span>
+    <span class="pill pill-cyan" style="top:50%;right:5%;animation-delay:2s">PostgreSQL</span>
+    <span class="pill pill-violet" style="top:80%;right:10%;animation-delay:1s">JWT</span>
+    <span class="pill pill-cyan" style="top:35%;right:18%;animation-delay:2.5s">REST API</span>
+  </div>
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-label">Available for Work</div>
+      <h1 class="hero-title">Hi, I'm Suresh <span class="wave">👋</span></h1>
+      <div class="hero-typewriter" aria-live="polite">
+        <span id="typewriter-text"></span><span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-bio">A passionate B.Tech CS (AI & ML) graduate from Hyderabad — building real-world solutions with Python, Django, React, and Docker. I turn ideas into deployed, working products.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">View My Projects ↓</a>
+        <a href="#resume" class="btn-outline">Download Resume ↓</a>
+      </div>
+      <div class="hero-socials" role="list">
+        <a href="https://github.com/suresh-dev" class="social-icon" aria-label="GitHub" target="_blank" rel="noopener">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/suresh" class="social-icon" aria-label="LinkedIn" target="_blank" rel="noopener">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="mailto:suresh.dev@email.com" class="social-icon" aria-label="Email">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+        <a href="#" class="social-icon" aria-label="Twitter">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-code" aria-hidden="true">
+      <div class="code-window">
+        <div class="code-header">
+          <span class="dot dot-r"></span>
+          <span class="dot dot-y"></span>
+          <span class="dot dot-g"></span>
+          <span class="code-file">jobboard/views.py</span>
+        </div>
+        <div class="code-body" id="codeBlock"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <div class="section-label reveal">About Me</div>
+    <h2 class="section-title reveal reveal-delay-1">The Builder <span>Behind the Code</span></h2>
+    <div class="about-grid">
+      <div class="about-photo reveal reveal-delay-2">
+        <div class="photo-ring">
+          <div class="photo-inner">👨‍💻</div>
+        </div>
+        <p class="about-tagline">CS Graduate · Builder · Problem Solver<br>Hyderabad, India 🇮🇳</p>
+        <div class="about-tags">
+          <span class="about-tag">Python</span>
+          <span class="about-tag">Django</span>
+          <span class="about-tag">React</span>
+          <span class="about-tag">Docker</span>
+          <span class="about-tag">PostgreSQL</span>
+        </div>
+      </div>
+      <div class="about-text reveal reveal-delay-3">
+        <p>I'm a <strong>B.Tech CS graduate with an AI & ML specialization</strong> from Hyderabad, class of 2025. My journey into tech started with a simple curiosity: what happens when you tell a computer what to do? That curiosity turned into an obsession with building — real things, deployed things, things that actually work.</p>
+        <p>I taught myself <strong>Django and Django REST Framework</strong> by building a full job board from scratch — complete with JWT authentication, role-based access, Docker containerization, and deployment on Render and Vercel. I didn't just follow tutorials; I broke things, debugged at midnight, and learned why architecture decisions matter.</p>
+        <p>Along the way, I picked up <strong>React, PostgreSQL, Docker, GitHub Actions, and the basics of scikit-learn and TensorFlow</strong>. My AI & ML coursework gave me a strong foundation in data preprocessing, model evaluation, and the math that drives modern ML systems.</p>
+        <p>I'm not just looking for a job — I'm looking for a <strong>team where I can learn fast, contribute immediately, and grow into a senior engineer</strong>. I thrive in environments where I can own a feature end-to-end.</p>
+
+        <div class="stats-grid">
+          <div class="glass stat-card reveal reveal-delay-1">
+            <span class="stat-num" data-target="3">0</span>
+            <div class="stat-label">Projects Deployed</div>
+          </div>
+          <div class="glass stat-card reveal reveal-delay-2">
+            <span class="stat-num" data-target="20">0</span>
+            <div class="stat-label">Technologies Learned</div>
+          </div>
+          <div class="glass stat-card reveal reveal-delay-3">
+            <span class="stat-num" data-target="2025">0</span>
+            <div class="stat-label">Graduate Year</div>
+          </div>
+          <div class="glass stat-card reveal reveal-delay-4">
+            <span class="stat-num">🟢</span>
+            <div class="stat-label">Open to Work</div>
+          </div>
+        </div>
+
+        <div class="looking-for reveal reveal-delay-5">
+          <h4>What I'm Looking For</h4>
+          <ul>
+            <li>Entry-level or junior role as a Python Full Stack or Backend Developer</li>
+            <li>Team that values learning, ownership, and building well-crafted software</li>
+            <li>Opportunity to contribute to real products and grow fast with mentorship</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-inner">
+    <div class="section-label reveal">Technical Expertise</div>
+    <h2 class="section-title reveal reveal-delay-1">My <span>Skill Set</span></h2>
+    <p class="section-sub reveal reveal-delay-2">A curated set of technologies I've worked with across projects, coursework, and self-study. Organized by proficiency level.</p>
+    <div class="skills-grid">
+      <div class="glass skill-category reveal reveal-delay-1">
+        <div class="skill-cat-title">🐍 Languages & Core</div>
+        <div class="skill-badges">
+          <span class="badge badge-pro">Python</span>
+          <span class="badge badge-pro">JavaScript</span>
+          <span class="badge badge-pro">SQL</span>
+          <span class="badge badge-pro">HTML5</span>
+          <span class="badge badge-pro">CSS3</span>
+        </div>
+      </div>
+      <div class="glass skill-category reveal reveal-delay-2">
+        <div class="skill-cat-title">⚛️ Frontend</div>
+        <div class="skill-badges">
+          <span class="badge badge-pro">React.js</span>
+          <span class="badge badge-pro">Tailwind CSS</span>
+          <span class="badge badge-fam">Bootstrap</span>
+          <span class="badge badge-pro">Responsive Design</span>
+          <span class="badge badge-fam">Chart.js</span>
+        </div>
+      </div>
+      <div class="glass skill-category reveal reveal-delay-3">
+        <div class="skill-cat-title">🔧 Backend & APIs</div>
+        <div class="skill-badges">
+          <span class="badge badge-pro">Django</span>
+          <span class="badge badge-pro">Django REST Framework</span>
+          <span class="badge badge-fam">Flask</span>
+          <span class="badge badge-pro">JWT Auth</span>
+          <span class="badge badge-pro">REST APIs</span>
+          <span class="badge badge-fam">OAuth2</span>
+        </div>
+      </div>
+      <div class="glass skill-category reveal reveal-delay-4">
+        <div class="skill-cat-title">🗄️ Databases</div>
+        <div class="skill-badges">
+          <span class="badge badge-pro">PostgreSQL</span>
+          <span class="badge badge-fam">MySQL</span>
+          <span class="badge badge-pro">SQLite</span>
+          <span class="badge badge-pro">Django ORM</span>
+          <span class="badge badge-fam">Indexing</span>
+          <span class="badge badge-fam">Query Optimization</span>
+        </div>
+      </div>
+      <div class="glass skill-category reveal reveal-delay-1">
+        <div class="skill-cat-title">☁️ DevOps & Tools</div>
+        <div class="skill-badges">
+          <span class="badge badge-pro">Docker</span>
+          <span class="badge badge-pro">Git & GitHub</span>
+          <span class="badge badge-fam">GitHub Actions</span>
+          <span class="badge badge-pro">Linux CLI</span>
+          <span class="badge badge-pro">Render</span>
+          <span class="badge badge-pro">Vercel</span>
+          <span class="badge badge-pro">Postman</span>
+          <span class="badge badge-learn">CI/CD</span>
+        </div>
+      </div>
+      <div class="glass skill-category reveal reveal-delay-2">
+        <div class="skill-cat-title">🤖 AI & Machine Learning</div>
+        <div class="skill-badges">
+          <span class="badge badge-fam">scikit-learn</span>
+          <span class="badge badge-pro">pandas</span>
+          <span class="badge badge-pro">numpy</span>
+          <span class="badge badge-learn">TensorFlow</span>
+          <span class="badge badge-pro">Jupyter Notebook</span>
+          <span class="badge badge-fam">Data Preprocessing</span>
+          <span class="badge badge-fam">Model Evaluation</span>
+        </div>
+      </div>
+    </div>
+    <div class="skill-legend reveal">
+      <div class="legend-item"><div class="legend-dot legend-dot-pro"></div>Proficient</div>
+      <div class="legend-item"><div class="legend-dot legend-dot-fam"></div>Familiar</div>
+      <div class="legend-item"><div class="legend-dot legend-dot-learn"></div>Learning</div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-inner">
+    <div class="section-label reveal">Featured Work</div>
+    <h2 class="section-title reveal reveal-delay-1">Projects I've <span>Built & Deployed</span></h2>
+    <p class="section-sub reveal reveal-delay-2">Every project here is live, real, and built end-to-end — from architecture to deployment. No tutorials, no shortcuts.</p>
+    <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <article class="glass project-card reveal reveal-delay-1">
+        <div class="project-preview proj-1-bg">
+          <div class="proj-lines">
+            <div class="proj-line" style="top:30%;animation-delay:0s"></div>
+            <div class="proj-line" style="top:60%;animation-delay:1.5s"></div>
+          </div>
+          <div class="proj-icon">🏢</div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Job Board Platform</h3>
+          <div class="project-stack">
+            <span class="stack-tag">DRF</span>
+            <span class="stack-tag">React</span>
+            <span class="stack-tag">PostgreSQL</span>
+            <span class="stack-tag">Docker</span>
+            <span class="stack-tag">JWT</span>
+            <span class="stack-tag">Render</span>
+            <span class="stack-tag">Vercel</span>
+          </div>
+          <ul class="project-desc">
+            <li>Full-stack job board with employer and job-seeker roles — employers post and manage listings; seekers browse, filter by stack/location, and apply with one click</li>
+            <li>JWT-secured Django REST Framework backend with custom permission classes and role-based access control</li>
+            <li>Dockerized with separate containers for backend, frontend, and PostgreSQL; deployed on Render (API) + Vercel (React SPA)</li>
+            <li>Key decision: chose DRF over a monolith to enable a clean API-first architecture and future mobile app support</li>
+          </ul>
+          <div class="project-links">
+            <a href="#" class="proj-link proj-link-live" aria-label="Live demo of Job Board Platform">Live Demo ↗</a>
+            <a href="https://github.com/suresh-dev" class="proj-link proj-link-gh" aria-label="GitHub for Job Board Platform">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="glass project-card reveal reveal-delay-2">
+        <div class="project-preview proj-2-bg">
+          <div class="proj-lines">
+            <div class="proj-line" style="top:40%;animation-delay:0.5s"></div>
+            <div class="proj-line" style="top:65%;animation-delay:2s"></div>
+          </div>
+          <div class="proj-icon">📊</div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">SaaS Analytics Dashboard</h3>
+          <div class="project-stack">
+            <span class="stack-tag">Django</span>
+            <span class="stack-tag">React</span>
+            <span class="stack-tag">PostgreSQL</span>
+            <span class="stack-tag">Chart.js</span>
+            <span class="stack-tag">REST API</span>
+          </div>
+          <ul class="project-desc">
+            <li>Multi-tenant analytics SaaS — users register, connect their data sources, and view interactive real-time charts and KPI cards on a personalized dashboard</li>
+            <li>Implemented tenant isolation at the database level using Django's ORM with tenant-scoped querysets and middleware</li>
+            <li>Role-based access control (Admin / Analyst / Viewer) with custom permission decorators; Chart.js for responsive data visualizations</li>
+            <li>Key decision: built a reusable Django middleware layer for tenant resolution — scalable to thousands of tenants</li>
+          </ul>
+          <div class="project-links">
+            <a href="#" class="proj-link proj-link-live">Live Demo ↗</a>
+            <a href="https://github.com/suresh-dev" class="proj-link proj-link-gh">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="glass project-card reveal reveal-delay-3">
+        <div class="project-preview proj-3-bg">
+          <div class="proj-lines">
+            <div class="proj-line" style="top:35%;animation-delay:1s"></div>
+            <div class="proj-line" style="top:70%;animation-delay:2.5s"></div>
+          </div>
+          <div class="proj-icon">🛒</div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">E-Commerce Platform</h3>
+          <div class="project-stack">
+            <span class="stack-tag">Django</span>
+            <span class="stack-tag">PostgreSQL</span>
+            <span class="stack-tag">Bootstrap</span>
+            <span class="stack-tag">Stripe API</span>
+            <span class="stack-tag">Docker</span>
+          </div>
+          <ul class="project-desc">
+            <li>Full e-commerce platform with product catalog, cart management, user authentication, order lifecycle tracking, and Stripe payment integration (test mode)</li>
+            <li>Custom Django admin panel extended for inventory management, bulk order processing, and sales reporting with CSV export</li>
+            <li>Session-based cart with anonymous user support; Dockerized for consistent local and production environments</li>
+            <li>Key decision: used Django's class-based views and mixins to build a DRY, maintainable codebase across 30+ views</li>
+          </ul>
+          <div class="project-links">
+            <a href="#" class="proj-link proj-link-live">Live Demo ↗</a>
+            <a href="https://github.com/suresh-dev" class="proj-link proj-link-gh">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="projects-more reveal">
+      <a href="https://github.com/suresh-dev" class="btn-outline" target="_blank" rel="noopener">More Projects on GitHub →</a>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="section-inner">
+    <div class="section-label reveal">Academic Background</div>
+    <h2 class="section-title reveal reveal-delay-1">Education <span>& Training</span></h2>
+    <div class="timeline reveal reveal-delay-2">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="glass" style="padding:1.8rem;border-radius:14px">
+          <div class="timeline-date">2021 — 2025</div>
+          <div class="timeline-title">B.Tech in Computer Science (AI & ML Specialization)</div>
+          <div class="timeline-school">University · Hyderabad, Telangana</div>
+          <div class="timeline-content">
+            <strong>Specialization:</strong> Artificial Intelligence & Machine Learning. Strong foundation in data structures, algorithms, operating systems, DBMS, and distributed systems — supplemented by hands-on AI/ML coursework including supervised learning, neural networks, and data preprocessing pipelines.
+            <div class="course-tags">
+              <span class="course-tag">Data Structures & Algorithms</span>
+              <span class="course-tag">DBMS</span>
+              <span class="course-tag">Operating Systems</span>
+              <span class="course-tag">Machine Learning</span>
+              <span class="course-tag">Deep Learning</span>
+              <span class="course-tag">Cloud Computing</span>
+              <span class="course-tag">Software Engineering</span>
+              <span class="course-tag">Computer Networks</span>
+              <span class="course-tag">Web Technologies</span>
+            </div>
+            <br><strong>Academic Projects:</strong>
+            <br>• <em>Student Performance Predictor</em> — ML model using scikit-learn (logistic regression, decision trees) to predict academic outcomes from behavioral data; 82% accuracy
+            <br>• <em>Library Management System</em> — Full-stack Django + PostgreSQL app with borrowing workflows, overdue notifications, and admin dashboard
+            <br>• <em>Sentiment Analysis API</em> — Flask-based REST API wrapping a fine-tuned NLP model for product review sentiment classification
+          </div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot timeline-dot-2"></div>
+        <div class="glass" style="padding:1.5rem;border-radius:14px">
+          <div class="timeline-date">2019 — 2021</div>
+          <div class="timeline-title">Intermediate (12th Grade) — MPC</div>
+          <div class="timeline-school">Board of Intermediate Education · Hyderabad</div>
+          <div class="timeline-content">Mathematics, Physics, Chemistry — strong quantitative foundation that underpins programming logic and algorithmic thinking.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot timeline-dot-3"></div>
+        <div class="glass" style="padding:1.5rem;border-radius:14px">
+          <div class="timeline-date">2018 — 2019</div>
+          <div class="timeline-title">SSC (10th Grade)</div>
+          <div class="timeline-school">Board of Secondary Education · Hyderabad</div>
+          <div class="timeline-content">Completed 10th grade with distinction in Mathematics and Science.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-inner">
+    <div class="section-label reveal">Building Experience</div>
+    <h2 class="section-title reveal reveal-delay-1">How I've Been <span>Growing</span></h2>
+    <p class="section-sub reveal reveal-delay-2">No corporate work experience yet — but I've been building, learning, and shipping every day. Here's how I've been preparing.</p>
+    <div class="exp-grid">
+      <div class="glass exp-card reveal reveal-delay-1">
+        <div class="exp-icon">🛠️</div>
+        <div class="exp-title">Independent Project Development</div>
+        <div class="exp-desc">Designed, built, and deployed 3 full-stack applications independently — handling backend architecture, frontend development, database design, Dockerization, and cloud deployment from scratch.</div>
+      </div>
+      <div class="glass exp-card reveal reveal-delay-2">
+        <div class="exp-icon">🌐</div>
+        <div class="exp-title">Open Source Exploration</div>
+        <div class="exp-desc">Actively exploring open-source Django and React repositories on GitHub — contributing issues, reading codebases, and learning professional code organization patterns.</div>
+      </div>
+      <div class="glass exp-card reveal reveal-delay-3">
+        <div class="exp-icon">🏆</div>
+        <div class="exp-title">Hackathon Participation</div>
+        <div class="exp-desc">Participated in university-level hackathons, building rapid prototypes under time pressure — strengthening problem decomposition, teamwork, and fast delivery skills.</div>
+      </div>
+      <div class="glass exp-card reveal reveal-delay-4">
+        <div class="exp-icon">📚</div>
+        <div class="exp-title">Continuous Self-Learning</div>
+        <div class="exp-desc">Completed 5+ structured courses on Udemy, Coursera, and freeCodeCamp. Maintained consistent GitHub commit history. Regular reader of Django docs, PEPs, and tech blogs.</div>
+      </div>
+      <div class="glass exp-card reveal reveal-delay-5">
+        <div class="exp-icon">🎓</div>
+        <div class="exp-title">Academic Research Project</div>
+        <div class="exp-desc">Contributed to a final year AI research project — building data preprocessing pipelines and training classification models. Presented findings to faculty and peers.</div>
+      </div>
+      <div class="glass exp-card reveal reveal-delay-1">
+        <div class="exp-icon">🤝</div>
+        <div class="exp-title">Peer Mentoring & Teaching</div>
+        <div class="exp-desc">Helped junior students with Python, DBMS, and web development concepts. Teaching solidified my own understanding of fundamentals — especially Django ORM, REST design, and SQL optimization.</div>
+      </div>
+    </div>
+    <div class="available-banner reveal">
+      <div class="avail-dot"></div>
+      <div class="avail-text">Actively seeking first full-time role — <span>available for immediate joining in Hyderabad</span> or remote. Open to internships and contract projects.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="section-inner">
+    <div class="section-label reveal">Credentials</div>
+    <h2 class="section-title reveal reveal-delay-1">Certifications <span>& Courses</span></h2>
+    <div class="certs-grid">
+      <div class="glass cert-card reveal reveal-delay-1">
+        <div class="cert-icon">🐍</div>
+        <div class="cert-name">Python Programming</div>
+        <div class="cert-provider">Coursera / NPTEL</div>
+        <a href="#" class="cert-verify">Verify Certificate →</a>
+      </div>
+      <div class="glass cert-card reveal reveal-delay-2">
+        <div class="cert-icon">⚙️</div>
+        <div class="cert-name">Django REST Framework — Complete Guide</div>
+        <div class="cert-provider">Udemy</div>
+        <a href="#" class="cert-verify">Verify Certificate →</a>
+      </div>
+      <div class="glass cert-card reveal reveal-delay-3">
+        <div class="cert-icon">⚛️</div>
+        <div class="cert-name">React — Complete Developer Course</div>
+        <div class="cert-provider">Udemy / freeCodeCamp</div>
+        <a href="#" class="cert-verify">Verify Certificate →</a>
+      </div>
+      <div class="glass cert-card reveal reveal-delay-4">
+        <div class="cert-icon">🐳</div>
+        <div class="cert-name">Docker Fundamentals</div>
+        <div class="cert-provider">Docker Official / Udemy</div>
+        <a href="#" class="cert-verify">Verify Certificate →</a>
+      </div>
+      <div class="glass cert-card reveal reveal-delay-1">
+        <div class="cert-icon">🤖</div>
+        <div class="cert-name">Machine Learning Specialization</div>
+        <div class="cert-provider">Coursera — Andrew Ng</div>
+        <a href="#" class="cert-verify">Verify Certificate →</a>
+      </div>
+      <div class="glass cert-card reveal reveal-delay-2">
+        <div class="cert-icon">🗄️</div>
+        <div class="cert-name">SQL & Database Design</div>
+        <div class="cert-provider">Udemy / NPTEL</div>
+        <a href="#" class="cert-verify">Verify Certificate →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TECH STACK -->
+<section id="techstack">
+  <div class="section-inner">
+    <div class="section-label reveal">Tech Stack</div>
+    <h2 class="section-title reveal reveal-delay-1">Tools of the <span>Trade</span></h2>
+    <p class="section-sub reveal reveal-delay-2">The full arsenal — every technology I've worked with across projects and study.</p>
+    <div class="tech-bento reveal reveal-delay-3">
+      <div class="glass tech-item"><span class="tech-logo">🐍</span><div class="tech-name">Python</div></div>
+      <div class="glass tech-item"><span class="tech-logo">⚛️</span><div class="tech-name">React</div></div>
+      <div class="glass tech-item"><span class="tech-logo">🎸</span><div class="tech-name">Django</div></div>
+      <div class="glass tech-item"><span class="tech-logo">🔥</span><div class="tech-name">Flask</div></div>
+      <div class="glass tech-item"><span class="tech-logo">🐘</span><div class="tech-name">PostgreSQL</div></div>
+      <div class="glass tech-item"><span class="tech-logo">🐳</span><div class="tech-name">Docker</div></div>
+      <div class="glass tech-item"><span class="tech-logo">📦</span><div class="tech-name">Git</div></div>
+      <div class="glass tech-item"><span class="tech-logo">🏗️</span><div class="tech-name">GitHub Actions</div></div>
+      <div class="glass tech-item"><span class="tech-logo">🌐</span><div class="tech-name">JavaScript</div></div>
+      <div class="glass tech-item"><span class="tech-logo">🎨</span><div class="tech-name">Tailwind CSS</div></div>
+      <div class="glass tech-item"><span class="tech-logo">🔐</span><div class="tech-name">JWT Auth</div></div>
+      <div class="glass tech-item"><span class="tech-logo">📡</span><div class="tech-name">REST API</div></div>
+      <div class="glass tech-item"><span class="tech-logo">🧮</span><div class="tech-name">pandas</div></div>
+      <div class="glass tech-item"><span class="tech-logo">🔢</span><div class="tech-name">numpy</div></div>
+      <div class="glass tech-item"><span class="tech-logo">📊</span><div class="tech-name">scikit-learn</div></div>
+      <div class="glass tech-item"><span class="tech-logo">🧠</span><div class="tech-name">TensorFlow</div></div>
+      <div class="glass tech-item"><span class="tech-logo">🖥️</span><div class="tech-name">Linux</div></div>
+      <div class="glass tech-item"><span class="tech-logo">🚀</span><div class="tech-name">Render</div></div>
+      <div class="glass tech-item"><span class="tech-logo">▲</span><div class="tech-name">Vercel</div></div>
+      <div class="glass tech-item"><span class="tech-logo">📬</span><div class="tech-name">Postman</div></div>
+      <div class="glass tech-item"><span class="tech-logo">📓</span><div class="tech-name">Jupyter</div></div>
+      <div class="glass tech-item"><span class="tech-logo">💾</span><div class="tech-name">SQLite</div></div>
+      <div class="glass tech-item"><span class="tech-logo">🗃️</span><div class="tech-name">MySQL</div></div>
+      <div class="glass tech-item"><span class="tech-logo">📝</span><div class="tech-name">VS Code</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section id="blog">
+  <div class="section-inner">
+    <div class="section-label reveal">Writing</div>
+    <h2 class="section-title reveal reveal-delay-1">Learning <span>Notes & Blog</span></h2>
+    <p class="section-sub reveal reveal-delay-2">I write about what I build. Documenting the journey — including the bugs, the breakthroughs, and the 2am debugging sessions.</p>
+    <div class="blog-grid">
+      <div class="glass blog-card reveal reveal-delay-1">
+        <div class="blog-tag">Django · React · Full Stack</div>
+        <h3 class="blog-title">What I Learned Building a Full-Stack Job Board with Django and React</h3>
+        <p class="blog-excerpt">From designing the database schema to wiring JWT auth between DRF and React, here's everything I wish I knew before starting — including the CORS debugging session that cost me 4 hours.</p>
+        <a href="#" class="blog-link">Read More →</a>
+      </div>
+      <div class="glass blog-card reveal reveal-delay-2">
+        <div class="blog-tag">Docker · DevOps</div>
+        <h3 class="blog-title">Docker for Python Developers: A Practical Beginner's Guide</h3>
+        <p class="blog-excerpt">Why you should Dockerize your Django app even before it's finished. A walkthrough of multi-container setups with docker-compose, environment variables, and common pitfalls.</p>
+        <a href="#" class="blog-link">Read More →</a>
+      </div>
+      <div class="glass blog-card reveal reveal-delay-3">
+        <div class="blog-tag">Django REST Framework · Security</div>
+        <h3 class="blog-title">Understanding JWT Authentication in Django REST Framework</h3>
+        <p class="blog-excerpt">Access tokens, refresh tokens, token blacklisting, and why stateless auth matters for scalable APIs. A deep dive into simplejwt with real code examples from my projects.</p>
+        <a href="#" class="blog-link">Read More →</a>
+      </div>
+    </div>
+    <span class="blog-coming reveal">✍️ Coming soon — writing more as I build. Follow on GitHub for updates.</span>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+  <div class="section-inner">
+    <div class="section-label reveal">Highlights</div>
+    <h2 class="section-title reveal reveal-delay-1">Achievements <span>& Extras</span></h2>
+    <div class="ach-grid">
+      <div class="ach-item reveal reveal-delay-1">
+        <div class="ach-icon">🚀</div>
+        <div class="ach-text"><strong>3 Full-Stack Apps Deployed</strong>Built and deployed 3 production-grade projects independently — job board, SaaS dashboard, and e-commerce platform — all live and accessible online.</div>
+      </div>
+      <div class="ach-item reveal reveal-delay-2">
+        <div class="ach-icon">🎓</div>
+        <div class="ach-text"><strong>AI & ML Specialization Graduate</strong>Completed a 4-year B.Tech with specialization in Artificial Intelligence and Machine Learning — class of 2025.</div>
+      </div>
+      <div class="ach-item reveal reveal-delay-3">
+        <div class="ach-icon">🐳</div>
+        <div class="ach-text"><strong>Self-Taught Docker & CI/CD</strong>Learned Docker, GitHub Actions, and cloud deployment entirely through documentation, projects, and self-study — no formal training.</div>
+      </div>
+      <div class="ach-item reveal reveal-delay-4">
+        <div class="ach-icon">📦</div>
+        <div class="ach-text"><strong>Consistent GitHub Commit History</strong>Maintained an active GitHub profile with regular commits across multiple repositories — demonstrating sustained learning and development discipline.</div>
+      </div>
+      <div class="ach-item reveal reveal-delay-5">
+        <div class="ach-icon">📚</div>
+        <div class="ach-text"><strong>5+ Online Certifications Completed</strong>Finished structured courses on Python, Django REST Framework, React, Docker, Machine Learning, and SQL from Udemy, Coursera, and freeCodeCamp.</div>
+      </div>
+      <div class="ach-item reveal reveal-delay-1">
+        <div class="ach-icon">🏗️</div>
+        <div class="ach-text"><strong>Full Architecture Ownership</strong>Designed database schemas, RESTful API contracts, and React component trees from scratch — owning every layer of each application.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="section-label reveal">Get In Touch</div>
+    <h2 class="section-title reveal reveal-delay-1">Let's Build Something <span>Together 🚀</span></h2>
+    <p class="section-sub reveal reveal-delay-2">I'm open to full-time roles, internships, freelance projects, and collaborations. If you have an opportunity or just want to connect — I'm one message away.</p>
+    <div class="contact-grid">
+      <form class="contact-form reveal reveal-delay-2" onsubmit="handleSubmit(event)" novalidate>
+        <div class="form-group">
+          <label class="form-label" for="name">Your Name</label>
+          <input class="form-input" type="text" id="name" name="name" placeholder="Rajesh Kumar" required aria-required="true">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="email">Email Address</label>
+          <input class="form-input" type="email" id="email" name="email" placeholder="rajesh@company.com" required aria-required="true">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="subject">Subject</label>
+          <select class="form-select" id="subject" name="subject" required aria-required="true">
+            <option value="" disabled selected>What's this about?</option>
+            <option value="job">Job Offer</option>
+            <option value="internship">Internship Opportunity</option>
+            <option value="freelance">Freelance Project</option>
+            <option value="collab">Collaboration</option>
+            <option value="hi">Just Saying Hi 👋</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="message">Message</label>
+          <textarea class="form-textarea" id="message" name="message" placeholder="Tell me about the role, project, or just what's on your mind..." required aria-required="true"></textarea>
+        </div>
+        <button type="submit" class="form-submit">Send Message ✦</button>
+        <div id="form-msg" style="font-size:0.85rem;color:var(--cyan);margin-top:0.5rem;display:none">✓ Message sent! I'll get back to you soon.</div>
+      </form>
+
+      <div class="contact-info reveal reveal-delay-3">
+        <span class="status-badge">🟢 Open to Work — Available Now</span>
+        <a href="mailto:suresh.dev@email.com" class="contact-detail">
+          <span class="contact-detail-icon">📧</span>
+          <div class="contact-detail-info">
+            <div class="label">Email</div>
+            <div class="value">suresh.dev@email.com</div>
+          </div>
+        </a>
+        <a href="https://linkedin.com/in/suresh" class="contact-detail" target="_blank" rel="noopener">
+          <span class="contact-detail-icon">💼</span>
+          <div class="contact-detail-info">
+            <div class="label">LinkedIn</div>
+            <div class="value">linkedin.com/in/suresh</div>
+          </div>
+        </a>
+        <a href="https://github.com/suresh-dev" class="contact-detail" target="_blank" rel="noopener">
+          <span class="contact-detail-icon">💻</span>
+          <div class="contact-detail-info">
+            <div class="label">GitHub</div>
+            <div class="value">github.com/suresh-dev</div>
+          </div>
+        </a>
+        <div class="contact-detail" style="cursor:default">
+          <span class="contact-detail-icon">📍</span>
+          <div class="contact-detail-info">
+            <div class="label">Location</div>
+            <div class="value">Hyderabad, Telangana, India</div>
+          </div>
+        </div>
+        <div class="contact-socials">
+          <a href="https://github.com/suresh-dev" class="social-icon" aria-label="GitHub" target="_blank" rel="noopener">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/suresh" class="social-icon" aria-label="LinkedIn" target="_blank" rel="noopener">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="mailto:suresh.dev@email.com" class="social-icon" aria-label="Email">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-logo">Suresh<span>.dev</span></div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">
+        Designed &amp; Built by Suresh — 2025 &nbsp;·&nbsp; Made with ❤️ in Hyderabad, India
+      </div>
+      <a href="#home" class="back-top" aria-label="Back to top">↑</a>
+    </div>
+  </div>
+</footer>
+
+<script defer>
+// Custom cursor
+const cursor = document.getElementById('cursor');
+const cursorRing = document.getElementById('cursor-ring');
+let mx = -100, my = -100, rx = -100, ry = -100;
+document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
+function animateCursor() {
+  cursor.style.left = mx + 'px'; cursor.style.top = my + 'px';
+  rx += (mx - rx) * 0.12; ry += (my - ry) * 0.12;
+  cursorRing.style.left = rx + 'px'; cursorRing.style.top = ry + 'px';
+  requestAnimationFrame(animateCursor);
+}
+animateCursor();
+document.querySelectorAll('a,button,input,textarea,select,.project-card,.tech-item,.cert-card').forEach(el => {
+  el.addEventListener('mouseenter', () => { cursor.style.transform = 'translate(-50%,-50%) scale(2)'; cursorRing.style.width='56px'; cursorRing.style.height='56px'; });
+  el.addEventListener('mouseleave', () => { cursor.style.transform = 'translate(-50%,-50%) scale(1)'; cursorRing.style.width='36px'; cursorRing.style.height='36px'; });
+});
+document.addEventListener('mouseleave', () => { cursor.style.opacity = '0'; cursorRing.style.opacity = '0'; });
+document.addEventListener('mouseenter', () => { cursor.style.opacity = '1'; cursorRing.style.opacity = '1'; });
+
+// Particles
+const particleContainer = document.getElementById('particles');
+for (let i = 0; i < 40; i++) {
+  const p = document.createElement('div');
+  p.className = 'particle';
+  p.style.cssText = `left:${Math.random()*100}%;bottom:${Math.random()*20}%;animation-duration:${4+Math.random()*8}s;animation-delay:${Math.random()*8}s;opacity:${0.3+Math.random()*0.5}`;
+  particleContainer.appendChild(p);
+}
+
+// Typewriter
+const roles = ['Python Developer', 'Full Stack Engineer', 'ML Enthusiast', 'DevOps Learner', 'Backend Engineer'];
+let ri = 0, ci = 0, typing = true;
+const tw = document.getElementById('typewriter-text');
+function typeStep() {
+  const word = roles[ri];
+  if (typing) {
+    tw.textContent = word.slice(0, ++ci);
+    if (ci === word.length) { typing = false; setTimeout(typeStep, 2000); return; }
+    setTimeout(typeStep, 80);
+  } else {
+    tw.textContent = word.slice(0, --ci);
+    if (ci === 0) { typing = true; ri = (ri + 1) % roles.length; setTimeout(typeStep, 400); return; }
+    setTimeout(typeStep, 40);
+  }
+}
+typeStep();
+
+// Code animation
+const code = `<span class="c-comment"># Job Board API — views.py</span>
+<span class="c-keyword">from</span> rest_framework <span class="c-keyword">import</span> generics, permissions
+<span class="c-keyword">from</span> rest_framework_simplejwt.views <span class="c-keyword">import</span> TokenObtainPairView
+<span class="c-keyword">from</span> .models <span class="c-keyword">import</span> Job, Application
+<span class="c-keyword">from</span> .serializers <span class="c-keyword">import</span> JobSerializer
+
+<span class="c-keyword">class</span> <span class="c-class">JobListView</span>(generics.ListCreateAPIView):
+    <span class="c-str">"""List jobs or post a new job listing."""</span>
+    serializer_class = <span class="c-class">JobSerializer</span>
+    permission_classes = [<span class="c-class">IsEmployerOrReadOnly</span>]
+
+    <span class="c-keyword">def</span> <span class="c-func">get_queryset</span>(<span class="c-self">self</span>):
+        qs = <span class="c-class">Job</span>.objects.<span class="c-func">filter</span>(is_active=<span class="c-num">True</span>)
+        tech = <span class="c-self">self</span>.request.query_params.<span class="c-func">get</span>(<span class="c-str">'tech'</span>)
+        <span class="c-keyword">if</span> tech:
+            qs = qs.<span class="c-func">filter</span>(stack__icontains=tech)
+        <span class="c-keyword">return</span> qs.<span class="c-func">order_by</span>(<span class="c-str">'-created_at'</span>)
+
+    <span class="c-keyword">def</span> <span class="c-func">perform_create</span>(<span class="c-self">self</span>, serializer):
+        serializer.<span class="c-func">save</span>(employer=<span class="c-self">self</span>.request.user)
+
+<span class="c-dec">@action</span>(detail=<span class="c-num">True</span>, methods=[<span class="c-str">'post'</span>])
+<span class="c-keyword">def</span> <span class="c-func">apply</span>(<span class="c-self">self</span>, request, pk=<span class="c-num">None</span>):
+    job = <span class="c-self">self</span>.<span class="c-func">get_object</span>()
+    <span class="c-class">Application</span>.objects.<span class="c-func">create</span>(
+        job=job, applicant=request.user
+    )
+    <span class="c-keyword">return</span> <span class="c-class">Response</span>({<span class="c-str">'status'</span>: <span class="c-str">'applied ✓'</span>})`;
+document.getElementById('codeBlock').innerHTML = code;
+
+// Intersection Observer for reveal
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Counter animation
+const counterObserver = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const el = e.target;
+      const target = parseInt(el.dataset.target);
+      if (!target) return;
+      const duration = target > 1000 ? 2000 : 1200;
+      const step = target / (duration / 16);
+      let current = 0;
+      const update = () => {
+        current = Math.min(current + step, target);
+        el.textContent = Math.floor(current) + (target === 20 ? '+' : '');
+        if (current < target) requestAnimationFrame(update);
+      };
+      update();
+      counterObserver.unobserve(el);
+    }
+  });
+}, { threshold: 0.5 });
+document.querySelectorAll('[data-target]').forEach(el => counterObserver.observe(el));
+
+// Active nav link
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-links a');
+window.addEventListener('scroll', () => {
+  const scrollY = window.scrollY;
+  sections.forEach(sec => {
+    const top = sec.offsetTop - 90, bottom = top + sec.offsetHeight;
+    if (scrollY >= top && scrollY < bottom) {
+      navLinks.forEach(a => { a.classList.remove('active'); if (a.getAttribute('href') === '#' + sec.id) a.classList.add('active'); });
+    }
+  });
+}, { passive: true });
+
+// Mobile menu
+document.getElementById('hamburger').addEventListener('click', () => {
+  document.getElementById('mobileMenu').classList.add('open');
+  document.getElementById('hamburger').setAttribute('aria-expanded','true');
+});
+document.getElementById('mobileClose').addEventListener('click', closeMobile);
+function closeMobile() {
+  document.getElementById('mobileMenu').classList.remove('open');
+  document.getElementById('hamburger').setAttribute('aria-expanded','false');
+}
+
+// Contact form
+function handleSubmit(e) {
+  e.preventDefault();
+  const msg = document.getElementById('form-msg');
+  msg.style.display = 'block';
+  setTimeout(() => { msg.style.display = 'none'; e.target.reset(); }, 4000);
+}
+
+// Tilt on project cards
+document.querySelectorAll('.project-card').forEach(card => {
+  card.addEventListener('mousemove', e => {
+    const rect = card.getBoundingClientRect();
+    const x = (e.clientX - rect.left) / rect.width - 0.5;
+    const y = (e.clientY - rect.top) / rect.height - 0.5;
+    card.style.transform = `translateY(-8px) rotateX(${-y*6}deg) rotateY(${x*6}deg)`;
+  });
+  card.addEventListener('mouseleave', () => { card.style.transform = ''; });
+});
+</script>
+</body>
+</html>
